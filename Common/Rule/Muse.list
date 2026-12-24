@@ -1,0 +1,139 @@
+# 一、Facebook 主站与短链
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,facebook.org
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,fb.watch
+DOMAIN-SUFFIX,fb.gg
+DOMAIN-SUFFIX,fburl.com
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,fbsbx.net
+DOMAIN-SUFFIX,thefacebook.com
+DOMAIN-SUFFIX,facebookbrand.com
+DOMAIN-SUFFIX,facebookmail.com
+DOMAIN-SUFFIX,fbworkmail.com
+DOMAIN-SUFFIX,facebookpay.com
+DOMAIN-SUFFIX,facebookportal.com
+DOMAIN-SUFFIX,facebooklive.com
+DOMAIN-SUFFIX,facebookgames.com
+DOMAIN-SUFFIX,freebasics.com
+DOMAIN-SUFFIX,internet.org
+# 二、Instagram
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,instagram.net
+DOMAIN-SUFFIX,cdninstagram.net
+DOMAIN-SUFFIX,ig.me
+DOMAIN-SUFFIX,igcdn.com
+DOMAIN-SUFFIX,igtv.com
+DOMAIN-SUFFIX,instagram-brand.com
+DOMAIN-SUFFIX,instagram-press.com
+DOMAIN-SUFFIX,instagram-engineering.com
+# 三、Messenger
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,fbmessenger.com
+DOMAIN-SUFFIX,m.me
+DOMAIN-SUFFIX,messengerdevelopers.com
+# 四、WhatsApp
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,whatsapp.biz
+DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,whatsapp.org
+DOMAIN-SUFFIX,whatsapp.tv
+DOMAIN-SUFFIX,whatsapp.info
+DOMAIN-SUFFIX,whatsapp.cc
+DOMAIN-SUFFIX,whatsappbrand.com
+# 五、Threads
+DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,facebookthreads.net
+# 六、Meta AI / Muse / Llama
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,atmeta.com
+# 七、Oculus / Meta Quest
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,ocul.us
+DOMAIN-SUFFIX,oculusvr.com
+DOMAIN-SUFFIX,oculusrift.com
+DOMAIN-SUFFIX,oculusconnect.com
+DOMAIN-SUFFIX,oculusforbusiness.com
+DOMAIN-SUFFIX,buyoculus.com
+DOMAIN-SUFFIX,binoculus.com
+DOMAIN-SUFFIX,oculus3d.com
+DOMAIN-SUFFIX,oculusblog.com
+# 八、Workplace
+DOMAIN-SUFFIX,workplace.com
+DOMAIN-SUFFIX,facebookwork.com
+DOMAIN-SUFFIX,workplaceusecases.com
+# 九、开发者 / 广告 / 支付
+DOMAIN,developers.facebook.com
+DOMAIN-SUFFIX,facebookdevelopers.com
+DOMAIN-SUFFIX,facebookads.com
+DOMAIN-SUFFIX,facebookmarketingpartners.com
+DOMAIN-SUFFIX,facebookblueprint.net
+DOMAIN-SUFFIX,accountkit.com
+DOMAIN-SUFFIX,crowdtangle.com
+DOMAIN-SUFFIX,fbthirdpartypixel.net
+DOMAIN-SUFFIX,fbthirdpartypixel.com
+DOMAIN-SUFFIX,opengraphprotocol.com
+DOMAIN-SUFFIX,opengraphprotocol.org
+DOMAIN-SUFFIX,ogp.me
+DOMAIN-SUFFIX,facebookconnect.com
+# 十、CDN 与基础设施
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbcdn.com
+DOMAIN,fbcdn-a.akamaihd.net
+DOMAIN-SUFFIX,fna.fbcdn.net
+DOMAIN-SUFFIX,tfbnw.net
+DOMAIN-SUFFIX,internalfb.com
+DOMAIN-SUFFIX,mcrouter.net
+# 十一、Meta 开源技术
+DOMAIN-SUFFIX,reactjs.org
+DOMAIN-SUFFIX,reactjs.com
+DOMAIN-SUFFIX,react.com
+DOMAIN-SUFFIX,rocksdb.org
+DOMAIN-SUFFIX,hhvm.com
+DOMAIN-SUFFIX,hacklang.org
+DOMAIN-SUFFIX,flowtype.org
+DOMAIN-SUFFIX,draftjs.org
+DOMAIN-SUFFIX,fasttext.cc
+DOMAIN-SUFFIX,botorch.org
+DOMAIN-SUFFIX,buckbuild.com
+DOMAIN-SUFFIX,recoiljs.org
+# 十二、关键词兜底（放最后）
+DOMAIN-KEYWORD,facebook
+DOMAIN-KEYWORD,instagram
+DOMAIN-KEYWORD,whatsapp
+DOMAIN-KEYWORD,oculus
+# 十三、IP 段补充（AS32934 主干聚合段）
+IP-CIDR,31.13.24.0/21,no-resolve
+IP-CIDR,31.13.64.0/18,no-resolve
+IP-CIDR,31.13.96.0/19,no-resolve
+IP-CIDR,45.64.40.0/22,no-resolve
+IP-CIDR,57.144.0.0/14,no-resolve
+IP-CIDR,66.220.144.0/20,no-resolve
+IP-CIDR,69.63.176.0/20,no-resolve
+IP-CIDR,69.171.224.0/19,no-resolve
+IP-CIDR,102.132.96.0/21,no-resolve
+IP-CIDR,103.4.96.0/22,no-resolve
+IP-CIDR,129.134.0.0/17,no-resolve
+IP-CIDR,157.240.0.0/17,no-resolve
+IP-CIDR,157.240.192.0/18,no-resolve
+IP-CIDR,163.70.128.0/17,no-resolve
+IP-CIDR,173.252.64.0/18,no-resolve
+IP-CIDR,173.252.96.0/19,no-resolve
+IP-CIDR,179.60.192.0/22,no-resolve
+IP-CIDR,204.15.20.0/22,no-resolve
+IP-CIDR,74.119.76.0/22,no-resolve
+IP-CIDR,185.89.216.0/23,no-resolve
+IP-CIDR,185.89.218.0/23,no-resolve
+IP-CIDR6,2a03:2880::/32,no-resolve
+IP-CIDR6,2620:0:1c00::/40,no-resolve
